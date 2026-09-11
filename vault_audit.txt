@@ -1,0 +1,6 @@
+DATE        DESK     COPY          STAMP
+2026-09-10  Bay      production    1873
+2026-09-10  Bay      rehearsal     0948
+2026-09-11  Ivory    production    9912
+2026-09-11  Cedar    production    6137
+2026-09-11  Linden   production    8031
