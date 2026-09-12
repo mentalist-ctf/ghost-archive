@@ -4,3 +4,8 @@ DATE        DESK     COPY          STAMP
 2026-09-11  Ivory    production    9912
 2026-09-11  Cedar    production    6137
 2026-09-11  Linden   production    8031
+2026-09-12  Linden   rehearsal     4455
+2026-09-12  Fern     rehearsal     4278
+2026-09-12  Linden   production    3506
+2026-09-12  Hazel    production    6297
+2026-09-12  Cedar    production    1904
